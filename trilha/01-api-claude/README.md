@@ -1,6 +1,6 @@
-# 01 — API do Claude
+# 01. API do Claude
 
-[← Anterior: 00 — Fundamentos](../00-fundamentos/README.md) · [Próximo: 02 — Prompt e saída estruturada →](../02-prompt-e-saida-estruturada/README.md)
+[← Anterior: 00. Fundamentos](../00-fundamentos/README.md) · [Próximo: 02. Prompt e saída estruturada →](../02-prompt-e-saida-estruturada/README.md)
 
 ## Objetivo
 
@@ -52,10 +52,10 @@ print(response.usage)         # tokens de entrada e de saída
 
 O campo `stop_reason` informa por que o modelo parou. Este campo é essencial no laço de um agente (módulo 04):
 
-- `end_turn` — o modelo terminou a resposta.
-- `tool_use` — o modelo pede a execução de uma ferramenta.
-- `max_tokens` — a resposta atingiu o limite. A resposta pode estar incompleta.
-- `stop_sequence` — o modelo encontrou uma sequência de parada.
+- `end_turn`: o modelo terminou a resposta.
+- `tool_use`: o modelo pede a execução de uma ferramenta.
+- `max_tokens`: a resposta atingiu o limite. A resposta pode estar incompleta.
+- `stop_sequence`: o modelo encontrou uma sequência de parada.
 
 ### 4. Família de modelos
 
@@ -104,8 +104,29 @@ Decisão comum no exame: usar um modelo maior como orquestrador e modelos menore
 |---|---|
 | Curso | [Claude Platform 101](https://anthropic.skilljar.com/claude-platform-101) |
 | Curso | [Building with the Claude API](https://anthropic.skilljar.com/claude-with-the-anthropic-api) |
-| Documentação | [Documentação da plataforma Claude](https://docs.claude.com) |
+| Documentação | [Documentação da plataforma Claude](https://platform.claude.com/docs/en/home) |
 | Opcional | [Claude with Amazon Bedrock](https://anthropic.skilljar.com/claude-in-amazon-bedrock) · [Claude on Google Cloud](https://anthropic.skilljar.com/claude-with-google-vertex) |
+| Documentação | [Models overview](https://platform.claude.com/docs/en/models/overview) · [Choosing a model](https://platform.claude.com/docs/en/about-claude/models/choosing-a-model) |
+| Documentação | [Working with the Messages API](https://platform.claude.com/docs/en/build-with-claude/working-with-messages) |
+| Documentação | [Streaming](https://platform.claude.com/docs/en/build-with-claude/streaming) · [Batch processing](https://platform.claude.com/docs/en/build-with-claude/batch-processing) · [Prompt caching](https://platform.claude.com/docs/en/build-with-claude/prompt-caching) |
+| Documentação | [Extended thinking](https://platform.claude.com/docs/en/build-with-claude/extended-thinking) · [Token counting](https://platform.claude.com/docs/en/build-with-claude/token-counting) |
+| Documentação | [Errors](https://platform.claude.com/docs/en/api/errors) · [Rate limits](https://platform.claude.com/docs/en/api/rate-limits) |
+
+## Na Wiki
+
+O [VFX LLM Wiki](https://github.com/vbfelix/vfx-llm-wiki) é o segundo cérebro do autor. O repositório é privado: os links abrem somente para quem tem acesso. No checkout local, leia cada página com `python scripts/wiki.py ler <id> --nivel visao`.
+
+| Página | Status | Uso neste módulo |
+|---|---|---|
+| [`documento/aihero-messages-system-prompts-and-reasoning-tokens`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/aihero-messages-system-prompts-and-reasoning-tokens.md) | rascunho | Mensagens, prompt de sistema e tokens de raciocínio. Seções 1, 2 e 5. |
+| [`documento/claude-dev-which-claude-model-should-you-build-with`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/claude-dev-which-claude-model-should-you-build-with.md) | rascunho | Guia da Anthropic para escolher entre Fable, Opus, Sonnet e Haiku e para misturar modelos com subagentes. Seção 4. |
+| [`ferramenta/claude-haiku-5-5`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/ferramentas/claude-haiku-5-5.md) | rascunho | Ficha do Haiku 5.5. Seção 4. |
+| [`ferramenta/claude-sonnet-5-5`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/ferramentas/claude-sonnet-5-5.md) | rascunho | Ficha do Sonnet 5.5. Seção 4. |
+| [`ferramenta/claude-opus-5-5`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/ferramentas/claude-opus-5-5.md) | rascunho | Ficha do Opus 5.5. Seção 4. |
+| [`ferramenta/claude-fable-5-2`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/ferramentas/claude-fable-5-2.md) | rascunho | Ficha do Fable 5.2. Seção 4. |
+| [`conceito/prompt-caching`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/prompt-caching.md) | rascunho | Reutilização de prefixos do prompt. Seção 5. |
+| [`documento/claude-dev-prompt-caching-is-everything`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/claude-dev-prompt-caching-is-everything.md) | rascunho | Como o Claude Code organiza o prompt para aproveitar o cache. Seção 5. |
+| [`conceito/custo-por-tarefa`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/custo-por-tarefa.md) | rascunho | Custo de ponta a ponta, não só preço por token. Decisões de arquitetura. |
 
 ## Autoavaliação
 

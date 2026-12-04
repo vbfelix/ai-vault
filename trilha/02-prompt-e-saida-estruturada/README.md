@@ -1,6 +1,6 @@
-# 02 — Prompt Engineering e saída estruturada
+# 02. Prompt Engineering e saída estruturada
 
-[← Anterior: 01 — API do Claude](../01-api-claude/README.md) · [Próximo: 03 — Ferramentas e MCP →](../03-ferramentas-e-mcp/README.md)
+[← Anterior: 01. API do Claude](../01-api-claude/README.md) · [Próximo: 03. Ferramentas e MCP →](../03-ferramentas-e-mcp/README.md)
 
 ## Objetivo
 
@@ -16,7 +16,7 @@ No fim deste módulo, você deve:
 
 | Domínio | Peso |
 |---|---|
-| **D3 — Prompt Engineering & Structured Output** | **20%** |
+| **D3: Prompt Engineering & Structured Output** | **20%** |
 
 Cenário do exame relacionado: *Structured data extraction*.
 
@@ -145,10 +145,30 @@ Atenção: uma nova tentativa sem a mensagem de erro específica raramente corri
 
 | Tipo | Recurso |
 |---|---|
-| Documentação | [Prompt engineering overview](https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview) |
-| Curso | [Building with the Claude API](https://anthropic.skilljar.com/claude-with-the-anthropic-api) — seções de prompt e avaliação |
+| Documentação | [Prompt engineering overview](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) |
+| Curso | [Building with the Claude API](https://anthropic.skilljar.com/claude-with-the-anthropic-api), seções de prompt e avaliação |
 | Repositório | [anthropics/prompt-eng-interactive-tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial) |
 | Repositório | [anthropics/courses](https://github.com/anthropics/courses) |
+| Documentação | [Prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices): [tags XML](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#structure-prompts-with-xml-tags), [exemplos](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#use-examples-effectively), [encadeamento](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#chain-complex-prompts) |
+| Documentação | [Structured outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) |
+| Documentação | [Create strong empirical evaluations](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests) |
+| Referência | [JSON Schema: getting started](https://json-schema.org/learn/getting-started-step-by-step) |
+| Guia | [Prompt Engineering Guide](https://github.com/dair-ai/Prompt-Engineering-Guide), DAIR.AI (gratuito) |
+| Blog | [Your AI Product Needs Evals](https://hamel.dev/blog/posts/evals/), Hamel Husain |
+
+## Na Wiki
+
+O [VFX LLM Wiki](https://github.com/vbfelix/vfx-llm-wiki) é o segundo cérebro do autor. O repositório é privado: os links abrem somente para quem tem acesso. No checkout local, leia cada página com `python scripts/wiki.py ler <id> --nivel visao`.
+
+| Página | Status | Uso neste módulo |
+|---|---|---|
+| [`conceito/prompt`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/prompt.md) | revisado | Definição e componentes de um prompt. Seção 1. |
+| [`documento/aihero-the-prompt-report`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/aihero-the-prompt-report.md) | rascunho | Indicação do estudo The Prompt Report e da sua taxonomia de técnicas. Seções 1 e 3. |
+| [`conceito/saida-estruturada`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/saida-estruturada.md) | rascunho | Geração de dados que obedecem a um esquema. Seções 4 a 6. |
+| [`conceito/llm-as-a-judge`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/llm-as-a-judge.md) | rascunho | Avaliação por um modelo com rubrica e a calibração contra julgamento humano. Seção 7. |
+| [`documento/claude-dev-solving-code-review-at-anthropic`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/claude-dev-solving-code-review-at-anthropic.md) | rascunho | Revisão de código em camadas no time do Claude Code. Seção 7 e cenário de CI. |
+| [`conceito/avaliacao-de-sistemas-de-ia`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/avaliacao-de-sistemas-de-ia.md) | revisado | Como medir a taxa de sucesso pedida no laboratório. |
+| [`tese/o-salto-vem-do-sistema-nao-do-prompt`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/teses/o-salto-vem-do-sistema-nao-do-prompt.md) | revisado | Tese do autor: o ganho vem do sistema, não de um prompt melhor. Contraponto à seção 1. |
 
 ## Autoavaliação
 

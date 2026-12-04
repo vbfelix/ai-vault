@@ -1,6 +1,6 @@
-# 03 — Design de ferramentas e integração MCP
+# 03. Design de ferramentas e integração MCP
 
-[← Anterior: 02 — Prompt e saída estruturada](../02-prompt-e-saida-estruturada/README.md) · [Próximo: 04 — Arquitetura de agentes →](../04-arquitetura-de-agentes/README.md)
+[← Anterior: 02. Prompt e saída estruturada](../02-prompt-e-saida-estruturada/README.md) · [Próximo: 04. Arquitetura de agentes →](../04-arquitetura-de-agentes/README.md)
 
 ## Objetivo
 
@@ -16,7 +16,7 @@ No fim deste módulo, você deve:
 
 | Domínio | Peso |
 |---|---|
-| **D4 — Tool Design & MCP Integration** | **18%** |
+| **D4: Tool Design & MCP Integration** | **18%** |
 
 ## Conceitos-chave
 
@@ -74,10 +74,10 @@ Uma ferramenta deve devolver erros que o modelo pode usar para decidir a próxim
 
 Diferencie:
 
-- **Erros transitórios** (tempo limite, indisponibilidade) — podem ter nova tentativa.
-- **Erros de entrada** (parâmetro inválido) — o modelo deve corrigir a entrada.
-- **Erros de negócio** (sem permissão, regra violada) — o modelo não deve repetir; deve informar ou escalar.
-- **Resultado vazio** — não é um erro. Informe claramente "nenhum resultado".
+- **Erros transitórios** (tempo limite, indisponibilidade): podem ter nova tentativa.
+- **Erros de entrada** (parâmetro inválido): o modelo deve corrigir a entrada.
+- **Erros de negócio** (sem permissão, regra violada): o modelo não deve repetir; deve informar ou escalar.
+- **Resultado vazio**: não é um erro. Informe claramente "nenhum resultado".
 
 ### 4. Quantidade e distribuição de ferramentas
 
@@ -110,8 +110,8 @@ O MCP é um protocolo aberto para conectar aplicações de IA a ferramentas e a 
 
 Transportes:
 
-- **stdio** — servidor local, processo filho do host.
-- **Streamable HTTP** — servidor remoto.
+- **stdio**: servidor local, processo filho do host.
+- **Streamable HTTP**: servidor remoto.
 
 ### 7. Configuração de MCP no Claude Code
 
@@ -168,9 +168,34 @@ Prefira `Grep` e `Glob` para encontrar código antes de ler arquivos inteiros. I
 |---|---|
 | Curso | [Introduction to Model Context Protocol](https://anthropic.skilljar.com/introduction-to-model-context-protocol) |
 | Curso | [Model Context Protocol: Advanced Topics](https://anthropic.skilljar.com/model-context-protocol-advanced-topics) |
-| Documentação | [Tool use — documentação Claude](https://docs.claude.com/en/docs/agents-and-tools/tool-use/overview) |
+| Documentação | [Tool use (documentação Claude)](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview) |
 | Especificação | [modelcontextprotocol.io](https://modelcontextprotocol.io) |
-| Artigo | [Writing effective tools for agents](https://www.anthropic.com/engineering/writing-tools-for-agents) |
+| Artigo | [Writing effective tools for agents](https://www.anthropic.com/research/writing-tools-for-agents) |
+| Documentação | [Define tools](https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools) · [Handle tool calls](https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-tool-calls) |
+| Documentação | [MCP connector](https://platform.claude.com/docs/en/agents-and-tools/mcp-connector) · [MCP no Claude Code](https://code.claude.com/docs/en/mcp) |
+| Artigo | [Introducing the Model Context Protocol](https://www.anthropic.com/news/model-context-protocol), Anthropic |
+| Artigo | [Advanced tool use](https://www.anthropic.com/research/advanced-tool-use) · [Code execution with MCP](https://www.anthropic.com/research/code-execution-with-mcp) · [The think tool](https://www.anthropic.com/research/claude-think-tool), Anthropic |
+| Curso gratuito | [MCP: Build Rich-Context AI Apps with Anthropic](https://www.deeplearning.ai/courses/mcp-build-rich-context-ai-apps-with-anthropic), DeepLearning.AI |
+| Curso gratuito | [Model Context Protocol (MCP) Course](https://huggingface.co/learn/mcp-course/unit0/introduction), Hugging Face |
+
+## Na Wiki
+
+O [VFX LLM Wiki](https://github.com/vbfelix/vfx-llm-wiki) é o segundo cérebro do autor. O repositório é privado: os links abrem somente para quem tem acesso. No checkout local, leia cada página com `python scripts/wiki.py ler <id> --nivel visao`.
+
+| Página | Status | Uso neste módulo |
+|---|---|---|
+| [`conceito/uso-de-ferramentas`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/uso-de-ferramentas.md) | revisado | Ciclo de uso de ferramentas. Seção 1. |
+| [`conceito/design-de-ferramentas-para-agentes`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/design-de-ferramentas-para-agentes.md) | rascunho | Descrição, granularidade e erros de ferramentas. Seções 2 a 4. |
+| [`documento/claude-dev-seeing-like-an-agent`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/claude-dev-seeing-like-an-agent.md) | rascunho | Como o time do Claude Code desenha, testa e aposenta ferramentas. Seções 2 e 4. |
+| [`conceito/agente-como-ferramenta`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/agente-como-ferramenta.md) | revisado | Agente especializado chamado como ferramenta, com contrato definido. Seção 4. |
+| [`conceito/interpretador-de-codigo-de-agentes`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/interpretador-de-codigo-de-agentes.md) | rascunho | Chamada programática de ferramentas dentro do harness. Complementa a seção 4. |
+| [`conceito/mcp`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/mcp.md) | revisado | Síntese do Model Context Protocol. Seção 6. |
+| [`documento/anthropic-academy-introduction-to-model-context-protocol`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/anthropic-academy-introduction-to-model-context-protocol.md) | revisado | Anotações do curso introdutório de MCP. Seção 6. |
+| [`documento/anthropic-academy-model-context-protocol-advanced-topics`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/anthropic-academy-model-context-protocol-advanced-topics.md) | revisado | Anotações do curso avançado de MCP. Seções 6 e 7. |
+| [`documento/aihero-how-does-the-model-context-protocol-work`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/aihero-how-does-the-model-context-protocol-work.md) | rascunho | Explicação de host, cliente e servidor. Seção 6. |
+| [`documento/aihero-logging-a-huge-mcp-footgun`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/aihero-logging-a-huge-mcp-footgun.md) | rascunho | Armadilha: log em stdout quebra o transporte stdio. Seção 6. |
+| [`conceito/conector`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/conector.md) | revisado | Integração que herda as permissões da pessoa na origem. Seção 7. |
+| [`conceito/prompt-injection`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/prompt-injection.md) | rascunho | Risco de instruções escondidas em dados de ferramentas. Seções 3 e 7. |
 
 ## Autoavaliação
 
