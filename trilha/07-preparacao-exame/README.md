@@ -105,14 +105,3 @@ A distribuição de horas segue o peso de cada domínio.
 | Agendamento | [Pearson VUE: Anthropic](https://www.pearsonvue.com/us/en/anthropic.html) |
 | Cursos | [Claude Academy: catálogo](https://academy.claude.com/courses) |
 | Artigo | [Building effective agents](https://www.anthropic.com/research/building-effective-agents), revisão final do domínio D1 |
-
-## Na Wiki
-
-O [VFX LLM Wiki](https://github.com/vbfelix/vfx-llm-wiki) é o segundo cérebro do autor. O repositório é privado: os links abrem somente para quem tem acesso. No checkout local, leia cada página com `python scripts/wiki.py ler <id> --nivel visao`.
-
-| Página | Status | Uso neste módulo |
-|---|---|---|
-| [`documento/nao-culpe-o-cavalo`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/nao-culpe-o-cavalo.md) | rascunho | Talk do autor. Exercício de revisão: o diagnóstico pelo harness aplica-se aos 6 cenários. |
-| [`conceito/harness`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/harness.md) | revisado | Síntese transversal de laço, ferramentas, contexto e limites. Revisão final. |
-| [`documento/anthropic-academy-the-ai-native-sdlc-playbook`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/anthropic-academy-the-ai-native-sdlc-playbook.md) | revisado | Ciclo de desenvolvimento com agentes, guardrails e avaliação. Cenários 2, 4 e 5. |
-| [`documento/anthropic-academy-building-effective-human-agent-teams`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/anthropic-academy-building-effective-human-agent-teams.md) | revisado | Equipes de pessoas e agentes. Cenários 1 e 4. |

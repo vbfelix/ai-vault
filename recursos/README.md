@@ -83,20 +83,7 @@ Catálogo: [anthropic.skilljar.com](https://anthropic.skilljar.com) · Página c
 | [Lost in the Middle](https://aclanthology.org/2024.tacl-1.9/), Liu et al., TACL 2024 | 06 |
 | [Blog de engenharia da Anthropic](https://www.anthropic.com/engineering) | Todos |
 
-## 8. Na Wiki: páginas centrais
-
-O [VFX LLM Wiki](https://github.com/vbfelix/vfx-llm-wiki) é privado. Cada módulo lista as páginas dele na seção **Na Wiki**. As páginas abaixo cobrem a trilha inteira.
-
-| Página | Módulos |
-|---|---|
-| [`conceito/harness`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/harness.md) | 04, 05, 06, 07 |
-| [`conceito/agente`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/agente.md) | 04 |
-| [`conceito/engenharia-de-contexto`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/engenharia-de-contexto.md) | 06 |
-| [`conceito/mcp`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/mcp.md) | 03 |
-| [`ferramenta/claude-code`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/ferramentas/claude-code.md) | 05 |
-| [`documento/nao-culpe-o-cavalo`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/nao-culpe-o-cavalo.md) | 04, 07 |
-
-## 9. Materiais de terceiros (não oficiais)
+## 8. Materiais de terceiros (não oficiais)
 
 Use somente como complemento. Valide o conteúdo com o Exam Guide oficial.
 

@@ -112,21 +112,13 @@ Decisão comum no exame: usar um modelo maior como orquestrador e modelos menore
 | Documentação | [Extended thinking](https://platform.claude.com/docs/en/build-with-claude/extended-thinking) · [Token counting](https://platform.claude.com/docs/en/build-with-claude/token-counting) |
 | Documentação | [Errors](https://platform.claude.com/docs/en/api/errors) · [Rate limits](https://platform.claude.com/docs/en/api/rate-limits) |
 
-## Na Wiki
+## Leituras complementares
 
-O [VFX LLM Wiki](https://github.com/vbfelix/vfx-llm-wiki) é o segundo cérebro do autor. O repositório é privado: os links abrem somente para quem tem acesso. No checkout local, leia cada página com `python scripts/wiki.py ler <id> --nivel visao`.
-
-| Página | Status | Uso neste módulo |
+| Tipo | Recurso | Uso neste módulo |
 |---|---|---|
-| [`documento/aihero-messages-system-prompts-and-reasoning-tokens`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/aihero-messages-system-prompts-and-reasoning-tokens.md) | rascunho | Mensagens, prompt de sistema e tokens de raciocínio. Seções 1, 2 e 5. |
-| [`documento/claude-dev-which-claude-model-should-you-build-with`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/claude-dev-which-claude-model-should-you-build-with.md) | rascunho | Guia da Anthropic para escolher entre Fable, Opus, Sonnet e Haiku e para misturar modelos com subagentes. Seção 4. |
-| [`ferramenta/claude-haiku-5-5`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/ferramentas/claude-haiku-5-5.md) | rascunho | Ficha do Haiku 5.5. Seção 4. |
-| [`ferramenta/claude-sonnet-5-5`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/ferramentas/claude-sonnet-5-5.md) | rascunho | Ficha do Sonnet 5.5. Seção 4. |
-| [`ferramenta/claude-opus-5-5`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/ferramentas/claude-opus-5-5.md) | rascunho | Ficha do Opus 5.5. Seção 4. |
-| [`ferramenta/claude-fable-5-2`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/ferramentas/claude-fable-5-2.md) | rascunho | Ficha do Fable 5.2. Seção 4. |
-| [`conceito/prompt-caching`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/prompt-caching.md) | rascunho | Reutilização de prefixos do prompt. Seção 5. |
-| [`documento/claude-dev-prompt-caching-is-everything`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/claude-dev-prompt-caching-is-everything.md) | rascunho | Como o Claude Code organiza o prompt para aproveitar o cache. Seção 5. |
-| [`conceito/custo-por-tarefa`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/custo-por-tarefa.md) | rascunho | Custo de ponta a ponta, não só preço por token. Decisões de arquitetura. |
+| Artigo | [Which Claude model should you build with?](https://claude.dev/blog/which-claude-model-should-you-build-with/), claude.dev | Escolha entre Fable, Opus, Sonnet e Haiku e mistura de modelos com subagentes. Seção 4. |
+| Artigo | [Prompt caching is everything](https://claude.dev/blog/lessons-from-building-claude-code-prompt-caching-is-everything/), claude.dev | Como o Claude Code organiza o prompt para aproveitar o cache. Seção 5. |
+| Artigo | [Messages, System Prompts and Reasoning Tokens](https://www.aihero.dev/messages-system-prompts-and-reasoning-tokens), Matt Pocock | Mensagens, prompt de sistema e tokens de raciocínio. Seções 1, 2 e 5. |
 
 ## Autoavaliação
 
