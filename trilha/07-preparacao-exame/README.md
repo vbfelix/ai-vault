@@ -1,6 +1,6 @@
-# 07 — Preparação para o exame CCAR-F
+# 07. Preparação para o exame CCAR-F
 
-[← Anterior: 06 — Contexto e confiabilidade](../06-contexto-e-confiabilidade/README.md) · [Início](../../README.md)
+[← Anterior: 06. Contexto e confiabilidade](../06-contexto-e-confiabilidade/README.md) · [Início](../../README.md)
 
 ## Objetivo
 
@@ -15,7 +15,7 @@ No fim deste módulo, você deve:
 
 1. Confirme que a sua empresa faz parte do Claude Partner Network. A adesão da empresa é gratuita em `claude.com/partners`.
 2. Acesse o Anthropic Partner Academy com o e-mail corporativo.
-3. Abra a página da certificação *Claude Certified Architect – Foundations*.
+3. Abra a página da certificação *Claude Certified Architect (Foundations)*.
 4. Baixe e leia o **Exam Guide** oficial. Ele é a fonte autorizada do escopo.
 5. Faça os cursos de preparação do Partner Academy.
 6. Registre-se e agende o exame na Pearson VUE (online ou presencial).
@@ -43,12 +43,12 @@ A distribuição de horas segue o peso de cada domínio.
 | Semana | Conteúdo | Horas |
 |---|---|---|
 | 1 | Módulos 00 e 01. Cursos Claude 101 e Claude Platform 101 | 6 |
-| 2 | Módulo 02 (D3 — 20%) | 8 |
-| 3 | Módulo 03 (D4 — 18%). Curso de MCP | 8 |
-| 4 | Módulo 04 (D1 — 27%), parte 1: laço, workflows | 8 |
-| 5 | Módulo 04 (D1 — 27%), parte 2: subagentes, hooks, sessões | 8 |
-| 6 | Módulo 05 (D2 — 20%). Cursos de Claude Code | 9 |
-| 7 | Módulo 06 (D5 — 15%) | 7 |
+| 2 | Módulo 02 (D3, 20%) | 8 |
+| 3 | Módulo 03 (D4, 18%). Curso de MCP | 8 |
+| 4 | Módulo 04 (D1, 27%), parte 1: laço, workflows | 8 |
+| 5 | Módulo 04 (D1, 27%), parte 2: subagentes, hooks, sessões | 8 |
+| 6 | Módulo 05 (D2, 20%). Cursos de Claude Code | 9 |
+| 7 | Módulo 06 (D5, 15%) | 7 |
 | 8 | Revisão dos 6 cenários. Questões de exemplo do Exam Guide. Pontos fracos | 6 |
 
 ## 4. Estratégia para questões de cenário
@@ -94,12 +94,25 @@ A distribuição de horas segue o peso de cada domínio.
 - A certificação é válida por 12 meses.
 - A renovação no prazo é gratuita e usa uma avaliação sem supervisão no Partner Academy.
 - Se a certificação expirar, você deve fazer o exame completo novamente.
-- Próximo passo possível: **Claude Certified Architect – Professional (CCAR-P)**, focada em integração, governança e avaliação em grande escala.
+- Próximo passo possível: **Claude Certified Architect (Professional) (CCAR-P)**, focada em integração, governança e avaliação em grande escala.
 
 ## Recursos
 
 | Tipo | Recurso |
 |---|---|
-| FAQ oficial | [Anthropic Partner Academy — FAQ de certificações](https://anthropic-partners.skilljar.com/page/faq-certifications) |
+| FAQ oficial | [Anthropic Partner Academy: FAQ de certificações](https://anthropic-partners.skilljar.com/page/faq-certifications) |
 | Anúncio oficial | [Four role-based Claude certifications](https://claude.com/resources/articles/four-role-based-claude-certifications) |
-| Agendamento | [Pearson VUE — Anthropic](https://www.pearsonvue.com/us/en/anthropic.html) |
+| Agendamento | [Pearson VUE: Anthropic](https://www.pearsonvue.com/us/en/anthropic.html) |
+| Cursos | [Claude Academy: catálogo](https://academy.claude.com/courses) |
+| Artigo | [Building effective agents](https://www.anthropic.com/research/building-effective-agents), revisão final do domínio D1 |
+
+## Na Wiki
+
+O [VFX LLM Wiki](https://github.com/vbfelix/vfx-llm-wiki) é o segundo cérebro do autor. O repositório é privado: os links abrem somente para quem tem acesso. No checkout local, leia cada página com `python scripts/wiki.py ler <id> --nivel visao`.
+
+| Página | Status | Uso neste módulo |
+|---|---|---|
+| [`documento/nao-culpe-o-cavalo`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/nao-culpe-o-cavalo.md) | rascunho | Talk do autor. Exercício de revisão: o diagnóstico pelo harness aplica-se aos 6 cenários. |
+| [`conceito/harness`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/harness.md) | revisado | Síntese transversal de laço, ferramentas, contexto e limites. Revisão final. |
+| [`documento/anthropic-academy-the-ai-native-sdlc-playbook`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/anthropic-academy-the-ai-native-sdlc-playbook.md) | revisado | Ciclo de desenvolvimento com agentes, guardrails e avaliação. Cenários 2, 4 e 5. |
+| [`documento/anthropic-academy-building-effective-human-agent-teams`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/anthropic-academy-building-effective-human-agent-teams.md) | revisado | Equipes de pessoas e agentes. Cenários 1 e 4. |

@@ -1,6 +1,6 @@
-# 00 — Fundamentos de IA e LLMs
+# 00. Fundamentos de IA e LLMs
 
-[← Início](../../README.md) · [Próximo: 01 — API do Claude →](../01-api-claude/README.md)
+[← Início](../../README.md) · [Próximo: 01. API do Claude →](../01-api-claude/README.md)
 
 ## Objetivo
 
@@ -55,14 +55,14 @@ Este módulo não corresponde a um domínio do exame. Ele é um pré-requisito p
 | Uso de ferramentas externas | Ausência de memória entre chamadas |
 | Análise de imagens e documentos | Sensibilidade à formulação do prompt |
 
-### 6. AI Fluency — framework 4D
+### 6. AI Fluency: framework 4D
 
 O framework AI Fluency da Anthropic define quatro competências:
 
-1. **Delegation** — decidir que trabalho a IA faz e que trabalho o humano faz.
-2. **Description** — descrever a tarefa, o contexto e o resultado esperado.
-3. **Discernment** — avaliar a qualidade e a precisão da saída.
-4. **Diligence** — assumir a responsabilidade pelo uso e pelo resultado.
+1. **Delegation**: decidir que trabalho a IA faz e que trabalho o humano faz.
+2. **Description**: descrever a tarefa, o contexto e o resultado esperado.
+3. **Discernment**: avaliar a qualidade e a precisão da saída.
+4. **Diligence**: assumir a responsabilidade pelo uso e pelo resultado.
 
 ## Laboratório
 
@@ -78,6 +78,29 @@ O framework AI Fluency da Anthropic define quatro competências:
 | Curso | [AI Capabilities and Limitations](https://anthropic.skilljar.com/ai-capabilities-and-limitations) |
 | Curso | [AI Fluency: Framework & Foundations](https://anthropic.skilljar.com/ai-fluency-framework-foundations) |
 | Curso | [Claude 101](https://anthropic.skilljar.com/claude-101) |
+| Vídeo | [Intro to Large Language Models](https://www.youtube.com/watch?v=zjkBMFhNj_g), Andrej Karpathy (gratuito) |
+| Vídeo | [Large Language Models explained briefly](https://3blue1brown.substack.com/p/large-language-models-explained-briefly), 3Blue1Brown (gratuito) |
+| Artigo | [Tracing the thoughts of a large language model](https://www.anthropic.com/research/tracing-thoughts-language-model), Anthropic |
+| Artigo | [Constitutional AI: Harmlessness from AI Feedback](https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback), Anthropic |
+| Documentação | [Reduce hallucinations](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations) |
+
+## Na Wiki
+
+O [VFX LLM Wiki](https://github.com/vbfelix/vfx-llm-wiki) é o segundo cérebro do autor. O repositório é privado: os links abrem somente para quem tem acesso. No checkout local, leia cada página com `python scripts/wiki.py ler <id> --nivel visao`.
+
+| Página | Status | Uso neste módulo |
+|---|---|---|
+| [`conceito/modelo-de-linguagem-de-grande-escala`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/modelo-de-linguagem-de-grande-escala.md) | revisado | Definição de LLM, fases de treino e limites. Seções 1 e 5. |
+| [`conceito/atencao`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/atencao.md) | revisado | Mecanismo do Transformer que pondera as partes do contexto. Seção 1. |
+| [`conceito/constituicao-do-claude`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/constituicao-do-claude.md) | rascunho | Documento de princípios que a Anthropic usa no treino do Claude. Seção 1, pós-treinamento. |
+| [`conceito/token`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/token.md) | revisado | Unidade de custo e de limite da API. Seção 2. |
+| [`conceito/tokenizacao`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/tokenizacao.md) | revisado | Como o texto vira tokens. Seção 2. |
+| [`conceito/janela-de-contexto`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/janela-de-contexto.md) | revisado | Limite de tokens por chamada e janela como recurso escasso. Seção 3. |
+| [`documento/anthropic-academy-intro-to-ai-capabilities-and-limitations`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/anthropic-academy-intro-to-ai-capabilities-and-limitations.md) | revisado | Anotações do curso AI Capabilities and Limitations. Seção 5. |
+| [`conceito/sicofancia-de-llm`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/sicofancia-de-llm.md) | rascunho | Limitação: o modelo concorda com quem pergunta. Complementa a seção 5. |
+| [`conceito/aprendizado-por-atalho`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/aprendizado-por-atalho.md) | rascunho | Limitação: regra de decisão apoiada numa pista superficial. Complementa a seção 5. |
+| [`conceito/4d-framework`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/4d-framework.md) | revisado | As quatro competências do AI Fluency. Seção 6. |
+| [`documento/anthropic-academy-ai-fluency-framework-and-foundations`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/anthropic-academy-ai-fluency-framework-and-foundations.md) | revisado | Anotações do curso AI Fluency. Seção 6. |
 
 ## Autoavaliação
 

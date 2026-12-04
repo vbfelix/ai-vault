@@ -1,6 +1,6 @@
-# 05 — Configuração e fluxos de trabalho do Claude Code
+# 05. Configuração e fluxos de trabalho do Claude Code
 
-[← Anterior: 04 — Arquitetura de agentes](../04-arquitetura-de-agentes/README.md) · [Próximo: 06 — Contexto e confiabilidade →](../06-contexto-e-confiabilidade/README.md)
+[← Anterior: 04. Arquitetura de agentes](../04-arquitetura-de-agentes/README.md) · [Próximo: 06. Contexto e confiabilidade →](../06-contexto-e-confiabilidade/README.md)
 
 ## Objetivo
 
@@ -17,7 +17,7 @@ No fim deste módulo, você deve:
 
 | Domínio | Peso |
 |---|---|
-| **D2 — Claude Code Configuration & Workflows** | **20%** |
+| **D2: Claude Code Configuration & Workflows** | **20%** |
 
 Cenários do exame relacionados: *Code generation with Claude Code*, *Developer productivity with Claude*, *Claude Code for continuous integration*.
 
@@ -60,8 +60,8 @@ Boas práticas:
 
 ### 4. Configurações e permissões
 
-- `.claude/settings.json` — configurações do projeto (versionado).
-- `.claude/settings.local.json` — configurações pessoais (não versionado).
+- `.claude/settings.json`: configurações do projeto (versionado).
+- `.claude/settings.local.json`: configurações pessoais (não versionado).
 - Defina listas de ferramentas e comandos permitidos e bloqueados.
 - Configure hooks no arquivo de configurações (por exemplo, `PreToolUse`, `PostToolUse`).
 
@@ -133,8 +133,40 @@ Fornecer um critério de verificação (por exemplo, testes que devem passar) é
 | Curso | [Claude Code in Action](https://anthropic.skilljar.com/claude-code-in-action) |
 | Curso | [Introduction to Agent Skills](https://anthropic.skilljar.com/introduction-to-agent-skills) |
 | Curso | [Introduction to Subagents](https://anthropic.skilljar.com/introduction-to-subagents) |
-| Documentação | [Claude Code — overview](https://docs.claude.com/en/docs/claude-code/overview) |
-| Artigo | [Claude Code: best practices for agentic coding](https://www.anthropic.com/engineering/claude-code-best-practices) |
+| Documentação | [Claude Code: overview](https://code.claude.com/docs/en/overview) |
+| Artigo | [Claude Code best practices](https://code.claude.com/docs/en/best-practices) |
+| Documentação | [Memory (CLAUDE.md)](https://code.claude.com/docs/en/memory) · [Settings](https://code.claude.com/docs/en/settings) · [Permissions](https://code.claude.com/docs/en/permissions) |
+| Documentação | [Skills](https://code.claude.com/docs/en/skills) · [Subagents](https://code.claude.com/docs/en/sub-agents) · [Plugins](https://code.claude.com/docs/en/plugins/overview) |
+| Documentação | [Hooks: guia](https://code.claude.com/docs/en/hooks-guide) · [Hooks: referência](https://code.claude.com/docs/en/hooks) |
+| Documentação | [Common workflows](https://code.claude.com/docs/en/common-workflows) · [Headless](https://code.claude.com/docs/en/headless) · [GitHub Actions](https://code.claude.com/docs/en/github-actions) |
+| Artigo | [Equipping agents for the real world with Agent Skills](https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills) · [Claude Code sandboxing](https://www.anthropic.com/research/claude-code-sandboxing), Anthropic |
+| Curso gratuito | [Claude Code: A Highly Agentic Coding Assistant](https://www.deeplearning.ai/courses/claude-code-a-highly-agentic-coding-assistant), DeepLearning.AI |
+
+## Na Wiki
+
+O [VFX LLM Wiki](https://github.com/vbfelix/vfx-llm-wiki) é o segundo cérebro do autor. O repositório é privado: os links abrem somente para quem tem acesso. No checkout local, leia cada página com `python scripts/wiki.py ler <id> --nivel visao`.
+
+| Página | Status | Uso neste módulo |
+|---|---|---|
+| [`ferramenta/claude-code`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/ferramentas/claude-code.md) | revisado | Síntese do Claude Code. Todo o módulo. |
+| [`documento/anthropic-academy-claude-code-101`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/anthropic-academy-claude-code-101.md) | revisado | Anotações do curso Claude Code 101. Todo o módulo. |
+| [`documento/anthropic-academy-claude-code-in-action`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/anthropic-academy-claude-code-in-action.md) | revisado | Anotações do curso Claude Code in Action. Todo o módulo. |
+| [`conceito/agents-md`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/agents-md.md) | revisado | Arquivos de instrução persistente, inclusive o CLAUDE.md. Seções 1 e 2. |
+| [`documento/aihero-never-run-claude-init`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/aihero-never-run-claude-init.md) | rascunho | Contraponto: argumentos contra o `/init` e a favor de um CLAUDE.md quase vazio. Laboratório, passo 2. |
+| [`conceito/comando`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/comando.md) | revisado | Invocação explícita de uma operação. Seção 3. |
+| [`conceito/agent-skill`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/agent-skill.md) | revisado | Pacote de instruções carregado quando a tarefa corresponde à descrição. Seção 3. |
+| [`documento/anthropic-academy-introduction-to-agent-skills`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/anthropic-academy-introduction-to-agent-skills.md) | revisado | Anotações do curso Introduction to Agent Skills. Seção 3. |
+| [`documento/claude-dev-how-we-use-skills`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/claude-dev-how-we-use-skills.md) | rascunho | Categorias de skills e dicas de escrita usadas na Anthropic. Seção 3. |
+| [`conceito/plugin`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/plugin.md) | revisado | Pacote que reúne skills, comandos e integrações. Seção 3. |
+| [`conceito/hook`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/hook.md) | revisado | Hooks como regra determinística. Seção 4. |
+| [`documento/aihero-how-to-use-claude-code-hooks-to-enforce-the-right-cli`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/aihero-how-to-use-claude-code-hooks-to-enforce-the-right-cli.md) | rascunho | Hook `PreToolUse` no lugar de instrução no CLAUDE.md. Seção 4. |
+| [`conceito/sandbox-de-agentes`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/sandbox-de-agentes.md) | rascunho | Isolamento do processo do agente. Seção 4. |
+| [`documento/anthropic-research/claude-code-auto-mode`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/anthropic-research/claude-code-auto-mode.md) | rascunho | Modo automático: classificadores no lugar de aprovações manuais. Seção 4. |
+| [`conceito/plan-mode`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/plan-mode.md) | revisado | Modo de plano. Seção 5. |
+| [`documento/aihero-plan-mode-introduction`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/aihero-plan-mode-introduction.md) | rascunho | Introdução prática ao modo de plano. Seção 5. |
+| [`conceito/verificacao-de-agentes`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/verificacao-de-agentes.md) | rascunho | Meios para o agente verificar o próprio trabalho. Seção 6. |
+| [`documento/claude-dev-how-the-claude-code-team-thinks-about-verification`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/claude-dev-how-the-claude-code-team-thinks-about-verification.md) | rascunho | Tipos de teste que o time do Claude Code usa para verificar. Seção 6. |
+| [`documento/claude-dev-solving-code-review-at-anthropic`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/claude-dev-solving-code-review-at-anthropic.md) | rascunho | Sete camadas de revisão, inclusive revisão por IA no CI. Seção 7. |
 
 ## Autoavaliação
 

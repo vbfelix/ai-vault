@@ -1,7 +1,7 @@
-# AI Vault — Trilha de aprendizado em IA com foco na certificação Claude Certified Architect – Foundations
+# AI Vault: trilha de aprendizado em IA com foco na certificação Claude Certified Architect (Foundations)
 
 Este repositório contém uma trilha de estudo sobre IA generativa e sistemas com agentes.
-A trilha tem um objetivo final: a aprovação no exame **Claude Certified Architect – Foundations (CCAR-F)**, da Anthropic.
+A trilha tem um objetivo final: a aprovação no exame **Claude Certified Architect, Foundations (CCAR-F)**, da Anthropic.
 
 Todo o conteúdo está em formato Markdown (`README.md` por módulo).
 Leia os módulos na ordem indicada.
@@ -14,7 +14,7 @@ Leia os módulos na ordem indicada.
 
 | Item | Valor |
 |---|---|
-| Nome | Claude Certified Architect – Foundations |
+| Nome | Claude Certified Architect (Foundations) |
 | Código | CCAR-F (versões anteriores: CCA-F, CCA-001) |
 | Público-alvo | Arquitetos de soluções que projetam e constroem sistemas com agentes usando Claude |
 | Formato | 60 questões de múltipla escolha e de múltipla resposta, baseadas em cenários |
@@ -35,19 +35,20 @@ Fonte oficial do escopo: o **Exam Guide** do CCAR-F, disponível na página da c
 
 | # | Domínio do exame | Peso | Módulo da trilha |
 |---|---|---|---|
-| — | Base conceitual (pré-requisito) | — | [00 — Fundamentos de IA e LLMs](trilha/00-fundamentos/README.md) |
-| — | Base técnica (pré-requisito) | — | [01 — API do Claude](trilha/01-api-claude/README.md) |
-| D3 | Prompt Engineering & Structured Output | 20% | [02 — Prompt e saída estruturada](trilha/02-prompt-e-saida-estruturada/README.md) |
-| D4 | Tool Design & MCP Integration | 18% | [03 — Ferramentas e MCP](trilha/03-ferramentas-e-mcp/README.md) |
-| D1 | Agentic Architecture & Orchestration | **27%** | [04 — Arquitetura de agentes](trilha/04-arquitetura-de-agentes/README.md) |
-| D2 | Claude Code Configuration & Workflows | 20% | [05 — Claude Code](trilha/05-claude-code/README.md) |
-| D5 | Context Management & Reliability | 15% | [06 — Contexto e confiabilidade](trilha/06-contexto-e-confiabilidade/README.md) |
-| — | Preparação final | — | [07 — Preparação para o exame](trilha/07-preparacao-exame/README.md) |
+| Pré | Base conceitual (pré-requisito) | Sem peso | [00. Fundamentos de IA e LLMs](trilha/00-fundamentos/README.md) |
+| Pré | Base técnica (pré-requisito) | Sem peso | [01. API do Claude](trilha/01-api-claude/README.md) |
+| D3 | Prompt Engineering & Structured Output | 20% | [02. Prompt e saída estruturada](trilha/02-prompt-e-saida-estruturada/README.md) |
+| D4 | Tool Design & MCP Integration | 18% | [03. Ferramentas e MCP](trilha/03-ferramentas-e-mcp/README.md) |
+| D1 | Agentic Architecture & Orchestration | **27%** | [04. Arquitetura de agentes](trilha/04-arquitetura-de-agentes/README.md) |
+| D2 | Claude Code Configuration & Workflows | 20% | [05. Claude Code](trilha/05-claude-code/README.md) |
+| D5 | Context Management & Reliability | 15% | [06. Contexto e confiabilidade](trilha/06-contexto-e-confiabilidade/README.md) |
+| Final | Preparação final | Sem peso | [07. Preparação para o exame](trilha/07-preparacao-exame/README.md) |
 
 Material de apoio:
 
 - [Recursos oficiais e complementares](recursos/README.md)
 - [Glossário](glossario/README.md)
+- [VFX LLM Wiki](https://github.com/vbfelix/vfx-llm-wiki) (repositório privado): cada módulo tem uma seção **Na Wiki** com as páginas relacionadas
 
 ### Por que esta ordem
 
@@ -72,26 +73,27 @@ A ordem da trilha não segue a ordem dos pesos. A ordem segue as dependências e
 
 Estrutura de cada módulo:
 
-- **Objetivo** — o que você deve saber fazer no fim do módulo.
-- **Relação com o exame** — domínio e peso.
-- **Conceitos-chave** — conteúdo técnico resumido.
-- **Decisões de arquitetura** — escolhas que o exame avalia.
-- **Laboratório** — exercício prático.
-- **Recursos** — cursos e documentação.
-- **Autoavaliação** — perguntas para revisão.
+- **Objetivo**: o que você deve saber fazer no fim do módulo.
+- **Relação com o exame**: domínio e peso.
+- **Conceitos-chave**: conteúdo técnico resumido.
+- **Decisões de arquitetura**: escolhas que o exame avalia.
+- **Laboratório**: exercício prático.
+- **Recursos**: cursos, documentação, artigos e materiais gratuitos. Todos os links foram verificados em 04/12/2026.
+- **Na Wiki**: páginas do segundo cérebro do autor ([VFX LLM Wiki](https://github.com/vbfelix/vfx-llm-wiki), repositório privado) ligadas a cada seção do módulo.
+- **Autoavaliação**: perguntas para revisão.
 
 ---
 
 ## 4. Checklist de progresso
 
-- [ ] 00 — Fundamentos de IA e LLMs
-- [ ] 01 — API do Claude
-- [ ] 02 — Prompt e saída estruturada
-- [ ] 03 — Ferramentas e MCP
-- [ ] 04 — Arquitetura de agentes
-- [ ] 05 — Claude Code
-- [ ] 06 — Contexto e confiabilidade
-- [ ] 07 — Preparação para o exame
+- [ ] 00. Fundamentos de IA e LLMs
+- [ ] 01. API do Claude
+- [ ] 02. Prompt e saída estruturada
+- [ ] 03. Ferramentas e MCP
+- [ ] 04. Arquitetura de agentes
+- [ ] 05. Claude Code
+- [ ] 06. Contexto e confiabilidade
+- [ ] 07. Preparação para o exame
 - [ ] Leitura completa do Exam Guide oficial
 - [ ] Exame agendado
 - [ ] Exame aprovado
