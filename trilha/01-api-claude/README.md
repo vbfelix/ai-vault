@@ -1,0 +1,116 @@
+# 01 — API do Claude
+
+[← Anterior: 00 — Fundamentos](../00-fundamentos/README.md) · [Próximo: 02 — Prompt e saída estruturada →](../02-prompt-e-saida-estruturada/README.md)
+
+## Objetivo
+
+No fim deste módulo, você deve:
+
+1. Fazer chamadas à Messages API.
+2. Escolher o modelo adequado a cada tarefa.
+3. Usar streaming, processamento em lote (batch) e cache de prompt.
+4. Gerenciar o histórico de uma conversa com múltiplos turnos.
+
+## Relação com o exame
+
+Este módulo é a base técnica dos domínios D1, D3, D4 e D5. O exame espera que você conheça a estrutura de uma chamada à API.
+
+## Conceitos-chave
+
+### 1. Estrutura da Messages API
+
+Uma chamada tem os campos principais abaixo:
+
+```python
+import anthropic
+
+client = anthropic.Anthropic()  # Lê a chave da variável ANTHROPIC_API_KEY
+
+response = client.messages.create(
+    model="claude-sonnet-5-5",
+    max_tokens=1024,
+    system="Você é um analista de dados. Responda de modo objetivo.",
+    messages=[
+        {"role": "user", "content": "Explique o que é uma chave primária."}
+    ],
+)
+
+print(response.content[0].text)
+print(response.stop_reason)   # end_turn, max_tokens, tool_use, stop_sequence
+print(response.usage)         # tokens de entrada e de saída
+```
+
+### 2. Papéis das mensagens
+
+| Papel | Função |
+|---|---|
+| `system` | Define o papel, as regras e o contexto fixo. Fica fora da lista `messages` |
+| `user` | Entrada do usuário ou resultados de ferramentas (`tool_result`) |
+| `assistant` | Resposta do modelo, incluindo pedidos de ferramenta (`tool_use`) |
+
+### 3. Campo `stop_reason`
+
+O campo `stop_reason` informa por que o modelo parou. Este campo é essencial no laço de um agente (módulo 04):
+
+- `end_turn` — o modelo terminou a resposta.
+- `tool_use` — o modelo pede a execução de uma ferramenta.
+- `max_tokens` — a resposta atingiu o limite. A resposta pode estar incompleta.
+- `stop_sequence` — o modelo encontrou uma sequência de parada.
+
+### 4. Família de modelos
+
+| Família | Uso típico |
+|---|---|
+| Haiku | Tarefas simples, alto volume, baixa latência, baixo custo |
+| Sonnet | Equilíbrio entre capacidade, custo e velocidade. Padrão para a maioria dos agentes |
+| Opus | Tarefas complexas, raciocínio longo, planejamento |
+
+Decisão comum no exame: usar um modelo maior como orquestrador e modelos menores como subagentes de tarefas simples.
+
+### 5. Recursos de otimização
+
+| Recurso | Quando usar |
+|---|---|
+| **Streaming** | Interfaces que mostram a resposta enquanto ela é gerada |
+| **Message Batches API** | Grandes volumes sem necessidade de resposta imediata. Custo menor. Processamento assíncrono |
+| **Prompt caching** | Prefixos longos e repetidos (documentos, instruções, definições de ferramentas) |
+| **Extended thinking** | Problemas que exigem raciocínio em várias etapas |
+
+### 6. Erros e limites
+
+- Trate erros HTTP 429 (limite de taxa) e 529 (sobrecarga) com novas tentativas e *backoff* exponencial.
+- Não repita automaticamente erros 400 (pedido inválido). Corrija o pedido.
+
+## Decisões de arquitetura
+
+| Situação | Decisão recomendada |
+|---|---|
+| Extração de dados de 100 mil documentos, sem urgência | Message Batches API |
+| Mesmo documento longo consultado em muitas perguntas | Prompt caching |
+| Chat interativo com usuário final | Streaming |
+| Classificação simples de alto volume | Modelo Haiku |
+
+## Laboratório
+
+1. Crie uma conta no Claude Console e gere uma chave de API.
+2. Instale o SDK: `pip install anthropic`.
+3. Escreva um script que mantém uma conversa de três turnos. Guarde o histórico numa lista.
+4. Imprima `usage` em cada turno. Observe o aumento dos tokens de entrada.
+5. Force `max_tokens=20`. Verifique o valor de `stop_reason`.
+
+## Recursos
+
+| Tipo | Recurso |
+|---|---|
+| Curso | [Claude Platform 101](https://anthropic.skilljar.com/claude-platform-101) |
+| Curso | [Building with the Claude API](https://anthropic.skilljar.com/claude-with-the-anthropic-api) |
+| Documentação | [Documentação da plataforma Claude](https://docs.claude.com) |
+| Opcional | [Claude with Amazon Bedrock](https://anthropic.skilljar.com/claude-in-amazon-bedrock) · [Claude on Google Cloud](https://anthropic.skilljar.com/claude-with-google-vertex) |
+
+## Autoavaliação
+
+1. Onde você coloca as instruções fixas de comportamento numa chamada à API?
+2. O que significa `stop_reason = "max_tokens"` e que ação a aplicação deve tomar?
+3. Quando você escolhe a Message Batches API em vez de chamadas síncronas?
+4. Que parte de um prompt é uma boa candidata para cache? Por quê?
+5. Como você trata um erro 529?

@@ -1,0 +1,146 @@
+# 05 — Configuração e fluxos de trabalho do Claude Code
+
+[← Anterior: 04 — Arquitetura de agentes](../04-arquitetura-de-agentes/README.md) · [Próximo: 06 — Contexto e confiabilidade →](../06-contexto-e-confiabilidade/README.md)
+
+## Objetivo
+
+No fim deste módulo, você deve:
+
+1. Configurar a hierarquia de arquivos `CLAUDE.md`.
+2. Criar comandos personalizados (slash commands) e skills.
+3. Configurar regras por caminho (path-specific rules).
+4. Escolher entre modo de plano e execução direta.
+5. Aplicar refinamento iterativo.
+6. Executar o Claude Code em pipelines de CI/CD.
+
+## Relação com o exame
+
+| Domínio | Peso |
+|---|---|
+| **D2 — Claude Code Configuration & Workflows** | **20%** |
+
+Cenários do exame relacionados: *Code generation with Claude Code*, *Developer productivity with Claude*, *Claude Code for continuous integration*.
+
+## Conceitos-chave
+
+### 1. Hierarquia do `CLAUDE.md`
+
+O `CLAUDE.md` é a memória de instruções do projeto. O Claude Code carrega estes arquivos no início da sessão.
+
+| Nível | Local | Uso |
+|---|---|---|
+| **Usuário** | `~/.claude/CLAUDE.md` | Preferências pessoais em todos os projetos. Não é compartilhado |
+| **Projeto** | `./CLAUDE.md` ou `./.claude/CLAUDE.md` | Regras da equipe. É versionado no Git |
+| **Subdiretório** | `./pasta/CLAUDE.md` | Regras de uma parte do código. Carregado quando o Claude trabalha nessa pasta |
+| **Local** | `CLAUDE.local.md` (fora do Git) | Preferências pessoais num projeto |
+
+Boas práticas:
+
+- Mantenha o arquivo curto e específico.
+- Inclua: comandos de build e teste, convenções de código, arquitetura, regras proibidas.
+- Use importações (`@caminho/arquivo.md`) para dividir conteúdo extenso.
+- Regras da equipe ficam no nível de projeto, não no nível de usuário.
+
+### 2. Regras por caminho
+
+- Regras que se aplicam somente a certos arquivos (por exemplo, `src/api/**`) podem ficar em arquivos de regras com padrão de caminho, ou num `CLAUDE.md` do subdiretório.
+- Isto evita carregar instruções irrelevantes no contexto.
+
+### 3. Slash commands e skills
+
+| Recurso | Descrição | Local de projeto |
+|---|---|---|
+| **Slash command** | Prompt reutilizável chamado pelo usuário com `/nome` | `.claude/commands/` |
+| **Skill** | Pasta com `SKILL.md`, instruções e scripts. O Claude carrega a skill quando a tarefa corresponde à descrição | `.claude/skills/` |
+| **Subagente** | Agente com prompt, ferramentas e contexto próprios | `.claude/agents/` |
+
+- Use argumentos (`$ARGUMENTS`) em comandos para torná-los reutilizáveis.
+- A descrição de uma skill decide quando ela é ativada. Escreva a descrição com cuidado.
+- Versione comandos, skills e subagentes no repositório para compartilhar com a equipe.
+
+### 4. Configurações e permissões
+
+- `.claude/settings.json` — configurações do projeto (versionado).
+- `.claude/settings.local.json` — configurações pessoais (não versionado).
+- Defina listas de ferramentas e comandos permitidos e bloqueados.
+- Configure hooks no arquivo de configurações (por exemplo, `PreToolUse`, `PostToolUse`).
+
+### 5. Modo de plano ou execução direta
+
+| Modo | Quando usar |
+|---|---|
+| **Modo de plano** | Mudança grande, várias partes do código, arquitetura incerta, alto risco. O Claude analisa e propõe um plano sem alterar arquivos |
+| **Execução direta** | Mudança pequena, clara e localizada |
+
+### 6. Refinamento iterativo
+
+1. Peça ao Claude que explore o código antes de alterar.
+2. Peça um plano.
+3. Implemente em etapas pequenas.
+4. Dê ao Claude uma forma de verificar o resultado: testes, linter, screenshot.
+5. Corrija com feedback específico.
+
+Fornecer um critério de verificação (por exemplo, testes que devem passar) é uma das práticas de maior efeito.
+
+### 7. Claude Code em CI/CD
+
+- Use o modo não interativo: `claude -p "instrução"`.
+- Use saída estruturada (por exemplo, `--output-format json`) para processar o resultado no pipeline.
+- Restrinja as ferramentas permitidas no pipeline.
+- Guarde a chave da API em segredos do CI, nunca no código.
+- Casos de uso: revisão automática de pull requests, triagem de issues, geração de testes.
+- Para revisão de PR, defina critérios explícitos para reduzir comentários sem valor (ver módulo 02).
+
+```yaml
+# Exemplo conceitual de etapa num pipeline
+- name: Revisão automática
+  run: |
+    claude -p "Revise o diff deste PR. Reporte somente erros e falhas de segurança." \
+      --output-format json \
+      --allowedTools "Read,Grep,Glob"
+  env:
+    ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+```
+
+## Decisões de arquitetura
+
+| Situação | Decisão recomendada |
+|---|---|
+| Regra de código para toda a equipe | `CLAUDE.md` de projeto, versionado |
+| Preferência pessoal de estilo | `~/.claude/CLAUDE.md` ou `CLAUDE.local.md` |
+| Regra que vale só para `/frontend` | `CLAUDE.md` do subdiretório ou regra por caminho |
+| Procedimento repetido por toda a equipe | Slash command ou skill em `.claude/` |
+| Refatoração em 30 arquivos | Modo de plano antes da execução |
+| Formatador deve rodar após toda edição | Hook `PostToolUse`, não instrução no `CLAUDE.md` |
+| Revisão de PR no pipeline | `claude -p` com saída JSON e ferramentas restritas |
+
+## Laboratório
+
+1. Instale o Claude Code e abra um repositório de teste.
+2. Execute `/init` para gerar um `CLAUDE.md`. Revise e reduza o conteúdo.
+3. Crie um `CLAUDE.md` num subdiretório com uma regra específica.
+4. Crie um slash command `/revisar` em `.claude/commands/`.
+5. Crie uma skill simples em `.claude/skills/`.
+6. Configure um hook que executa o formatador após cada edição.
+7. Execute uma tarefa no modo de plano e outra em execução direta. Compare.
+8. Execute o Claude Code em modo não interativo num GitHub Action.
+
+## Recursos
+
+| Tipo | Recurso |
+|---|---|
+| Curso | [Claude Code 101](https://anthropic.skilljar.com/claude-code-101) |
+| Curso | [Claude Code in Action](https://anthropic.skilljar.com/claude-code-in-action) |
+| Curso | [Introduction to Agent Skills](https://anthropic.skilljar.com/introduction-to-agent-skills) |
+| Curso | [Introduction to Subagents](https://anthropic.skilljar.com/introduction-to-subagents) |
+| Documentação | [Claude Code — overview](https://docs.claude.com/en/docs/claude-code/overview) |
+| Artigo | [Claude Code: best practices for agentic coding](https://www.anthropic.com/engineering/claude-code-best-practices) |
+
+## Autoavaliação
+
+1. Onde você coloca uma regra que todos os desenvolvedores devem seguir? E uma preferência pessoal?
+2. Qual é a diferença entre um slash command e uma skill?
+3. Quando você usa o modo de plano?
+4. Por que um hook é melhor que uma instrução no `CLAUDE.md` para executar o formatador?
+5. Que opções você usa para executar o Claude Code num pipeline de CI?
+6. Como você reduz comentários irrelevantes numa revisão automática de PR?
