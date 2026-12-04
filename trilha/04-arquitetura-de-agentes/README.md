@@ -162,32 +162,16 @@ Regra: se uma violação é inaceitável, não confie somente no prompt. Use um 
 | Blog | [LLM Powered Autonomous Agents](https://lilianweng.github.io/posts/2023-06-23-agent), Lilian Weng |
 | Curso gratuito | [AI Agents Course](https://huggingface.co/learn/agents-course), Hugging Face |
 
-## Na Wiki
+## Leituras complementares
 
-O [VFX LLM Wiki](https://github.com/vbfelix/vfx-llm-wiki) é o segundo cérebro do autor. O repositório é privado: os links abrem somente para quem tem acesso. No checkout local, leia cada página com `python scripts/wiki.py ler <id> --nivel visao`.
-
-| Página | Status | Uso neste módulo |
+| Tipo | Recurso | Uso neste módulo |
 |---|---|---|
-| [`conceito/agente`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/agente.md) | revisado | Definição de agente e diferença para workflow. Seção 1. |
-| [`conceito/autonomia-de-agentes`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/autonomia-de-agentes.md) | rascunho | Grau de autonomia e como a Anthropic o mede. Seção 1. |
-| [`documento/aihero-building-effective-agents`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/aihero-building-effective-agents.md) | rascunho | Resumo comentado do artigo Building effective agents. Seção 2. |
-| [`conceito/workflow-dinamico`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/workflow-dinamico.md) | rascunho | Script que o agente escreve para orquestrar subagentes. Seção 2. |
-| [`documento/claude-dev-a-harness-for-every-task-dynamic-workflows`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/claude-dev-a-harness-for-every-task-dynamic-workflows.md) | rascunho | Padrões de composição dos workflows dinâmicos do Claude Code. Seção 2. |
-| [`conceito/loop-agentico`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/loop-agentico.md) | revisado | Laço de raciocínio, ação e observação. Seção 3. |
-| [`conceito/react`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/react.md) | rascunho | Padrão de origem do laço pensamento, ação e observação. Seção 3. |
-| [`conceito/subagente`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/subagente.md) | revisado | Subagente com contexto isolado. Seção 4. |
-| [`documento/anthropic-academy-introduction-to-subagents`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/anthropic-academy-introduction-to-subagents.md) | revisado | Anotações do curso Introduction to Subagents. Seção 4. |
-| [`conceito/sistema-multiagente`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/sistema-multiagente.md) | revisado | Arquiteturas com vários agentes. Seção 4. |
-| [`documento/anthropic-research/multiagent-systems`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/anthropic-research/multiagent-systems.md) | rascunho | Falhas de coordenação em enxames de agentes Claude. Seção 4, erros comuns. |
-| [`conceito/hook`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/hook.md) | revisado | Gatilho determinístico no fluxo do agente. Seção 5. |
-| [`conceito/guardrail`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/guardrail.md) | revisado | Restrição antes, durante ou depois da execução. Seção 5. |
-| [`conceito/middleware-de-agente`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/middleware-de-agente.md) | rascunho | Código em pontos fixos do laço. Complementa a seção 5. |
-| [`conceito/ralph-loop`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/ralph-loop.md) | rascunho | Laço que repete o mesmo prompt sobre uma lista de tarefas. Seções 6 e 7. |
-| [`documento/anthropic-research/harness-design-long-running-apps`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/anthropic-research/harness-design-long-running-apps.md) | rascunho | Harness com planejador, gerador e avaliador. Seções 4 e 6. |
-| [`conceito/harness`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/harness.md) | revisado | Tudo que cerca o modelo: laço, ferramentas, contexto e limites. Seção 8. |
-| [`documento/anthropic-research/managed-agents`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/anthropic-research/managed-agents.md) | rascunho | Separação entre sessão, harness e sandbox no Managed Agents. Seção 8. |
-| [`documento/claude-dev-building-effective-agent-automations`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/claude-dev-building-effective-agent-automations.md) | rascunho | Automação agendada com Managed Agents e os seus modos de falha. Laboratório. |
-| [`documento/nao-culpe-o-cavalo`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/nao-culpe-o-cavalo.md) | rascunho | Talk do autor: quando o agente erra, olhe primeiro para o harness. Visão geral do módulo. |
+| Artigo | [Anthropic thinks you should build agents like this](https://www.aihero.dev/building-effective-agents), Matt Pocock | Resumo comentado de Building effective agents. Seção 2. |
+| Artigo | [A harness for every task: dynamic workflows in Claude Code](https://claude.dev/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code/), claude.dev | Padrões de composição de subagentes. Seção 2. |
+| Pesquisa | [Multiagent systems](https://www.anthropic.com/research/multiagent-systems), Anthropic | Falhas de coordenação entre agentes. Seção 4, erros comuns. |
+| Pesquisa | [Harness design for long-running apps](https://www.anthropic.com/research/harness-design-long-running-apps), Anthropic | Harness com planejador, gerador e avaliador. Seções 4 e 6. |
+| Artigo | [Managed Agents](https://www.anthropic.com/research/managed-agents), Anthropic | Separação entre sessão, harness e sandbox. Seção 8. |
+| Artigo | [Building effective agent automations](https://claude.dev/blog/building-effective-agent-automations/), claude.dev | Automação agendada e os seus modos de falha. Laboratório. |
 
 ## Autoavaliação
 

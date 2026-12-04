@@ -156,19 +156,12 @@ Atenção: uma nova tentativa sem a mensagem de erro específica raramente corri
 | Guia | [Prompt Engineering Guide](https://github.com/dair-ai/Prompt-Engineering-Guide), DAIR.AI (gratuito) |
 | Blog | [Your AI Product Needs Evals](https://hamel.dev/blog/posts/evals/), Hamel Husain |
 
-## Na Wiki
+## Leituras complementares
 
-O [VFX LLM Wiki](https://github.com/vbfelix/vfx-llm-wiki) é o segundo cérebro do autor. O repositório é privado: os links abrem somente para quem tem acesso. No checkout local, leia cada página com `python scripts/wiki.py ler <id> --nivel visao`.
-
-| Página | Status | Uso neste módulo |
+| Tipo | Recurso | Uso neste módulo |
 |---|---|---|
-| [`conceito/prompt`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/prompt.md) | revisado | Definição e componentes de um prompt. Seção 1. |
-| [`documento/aihero-the-prompt-report`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/aihero-the-prompt-report.md) | rascunho | Indicação do estudo The Prompt Report e da sua taxonomia de técnicas. Seções 1 e 3. |
-| [`conceito/saida-estruturada`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/saida-estruturada.md) | rascunho | Geração de dados que obedecem a um esquema. Seções 4 a 6. |
-| [`conceito/llm-as-a-judge`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/llm-as-a-judge.md) | rascunho | Avaliação por um modelo com rubrica e a calibração contra julgamento humano. Seção 7. |
-| [`documento/claude-dev-solving-code-review-at-anthropic`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/claude-dev-solving-code-review-at-anthropic.md) | rascunho | Revisão de código em camadas no time do Claude Code. Seção 7 e cenário de CI. |
-| [`conceito/avaliacao-de-sistemas-de-ia`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/avaliacao-de-sistemas-de-ia.md) | revisado | Como medir a taxa de sucesso pedida no laboratório. |
-| [`tese/o-salto-vem-do-sistema-nao-do-prompt`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/teses/o-salto-vem-do-sistema-nao-do-prompt.md) | revisado | Tese do autor: o ganho vem do sistema, não de um prompt melhor. Contraponto à seção 1. |
+| Artigo | [Here's 2024's best resource on prompt engineering](https://www.aihero.dev/the-prompt-report), Matt Pocock | Indicação do estudo The Prompt Report e da taxonomia de técnicas. Seções 1 e 3. |
+| Artigo | [How the Claude Code team does code review](https://claude.dev/blog/solving-code-review-at-anthropic/), claude.dev | Revisão de código em camadas, com critérios explícitos. Seção 7. |
 
 ## Autoavaliação
 

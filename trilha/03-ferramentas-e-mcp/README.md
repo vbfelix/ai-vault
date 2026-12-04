@@ -178,24 +178,15 @@ Prefira `Grep` e `Glob` para encontrar código antes de ler arquivos inteiros. I
 | Curso gratuito | [MCP: Build Rich-Context AI Apps with Anthropic](https://www.deeplearning.ai/courses/mcp-build-rich-context-ai-apps-with-anthropic), DeepLearning.AI |
 | Curso gratuito | [Model Context Protocol (MCP) Course](https://huggingface.co/learn/mcp-course/unit0/introduction), Hugging Face |
 
-## Na Wiki
+## Leituras complementares
 
-O [VFX LLM Wiki](https://github.com/vbfelix/vfx-llm-wiki) é o segundo cérebro do autor. O repositório é privado: os links abrem somente para quem tem acesso. No checkout local, leia cada página com `python scripts/wiki.py ler <id> --nivel visao`.
-
-| Página | Status | Uso neste módulo |
+| Tipo | Recurso | Uso neste módulo |
 |---|---|---|
-| [`conceito/uso-de-ferramentas`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/uso-de-ferramentas.md) | revisado | Ciclo de uso de ferramentas. Seção 1. |
-| [`conceito/design-de-ferramentas-para-agentes`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/design-de-ferramentas-para-agentes.md) | rascunho | Descrição, granularidade e erros de ferramentas. Seções 2 a 4. |
-| [`documento/claude-dev-seeing-like-an-agent`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/claude-dev-seeing-like-an-agent.md) | rascunho | Como o time do Claude Code desenha, testa e aposenta ferramentas. Seções 2 e 4. |
-| [`conceito/agente-como-ferramenta`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/agente-como-ferramenta.md) | revisado | Agente especializado chamado como ferramenta, com contrato definido. Seção 4. |
-| [`conceito/interpretador-de-codigo-de-agentes`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/interpretador-de-codigo-de-agentes.md) | rascunho | Chamada programática de ferramentas dentro do harness. Complementa a seção 4. |
-| [`conceito/mcp`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/mcp.md) | revisado | Síntese do Model Context Protocol. Seção 6. |
-| [`documento/anthropic-academy-introduction-to-model-context-protocol`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/anthropic-academy-introduction-to-model-context-protocol.md) | revisado | Anotações do curso introdutório de MCP. Seção 6. |
-| [`documento/anthropic-academy-model-context-protocol-advanced-topics`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/anthropic-academy-model-context-protocol-advanced-topics.md) | revisado | Anotações do curso avançado de MCP. Seções 6 e 7. |
-| [`documento/aihero-how-does-the-model-context-protocol-work`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/aihero-how-does-the-model-context-protocol-work.md) | rascunho | Explicação de host, cliente e servidor. Seção 6. |
-| [`documento/aihero-logging-a-huge-mcp-footgun`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/aihero-logging-a-huge-mcp-footgun.md) | rascunho | Armadilha: log em stdout quebra o transporte stdio. Seção 6. |
-| [`conceito/conector`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/conector.md) | revisado | Integração que herda as permissões da pessoa na origem. Seção 7. |
-| [`conceito/prompt-injection`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/prompt-injection.md) | rascunho | Risco de instruções escondidas em dados de ferramentas. Seções 3 e 7. |
+| Artigo | [Seeing like an agent: how we design tools in Claude Code](https://claude.dev/blog/seeing-like-an-agent/), claude.dev | Como o time do Claude Code desenha, testa e aposenta ferramentas. Seções 2 e 4. |
+| Documentação | [What is the Model Context Protocol?](https://modelcontextprotocol.io/docs/getting-started/intro) | Introdução oficial ao MCP. Seção 6. |
+| Artigo | [How Does The Model Context Protocol Work?](https://www.aihero.dev/how-does-the-model-context-protocol-work), Matt Pocock | Host, cliente e servidor. Seção 6. |
+| Artigo | [Logging: A Huge MCP Footgun](https://www.aihero.dev/logging-a-huge-mcp-footgun), Matt Pocock | Armadilha: log em stdout quebra o transporte stdio. Seção 6. |
+| Documentação | [Use connectors to extend Claude's capabilities](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities) | Conectores e permissões herdadas. Seção 7. |
 
 ## Autoavaliação
 

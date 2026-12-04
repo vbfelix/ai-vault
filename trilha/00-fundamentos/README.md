@@ -84,23 +84,12 @@ O framework AI Fluency da Anthropic define quatro competências:
 | Artigo | [Constitutional AI: Harmlessness from AI Feedback](https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback), Anthropic |
 | Documentação | [Reduce hallucinations](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations) |
 
-## Na Wiki
+## Leituras complementares
 
-O [VFX LLM Wiki](https://github.com/vbfelix/vfx-llm-wiki) é o segundo cérebro do autor. O repositório é privado: os links abrem somente para quem tem acesso. No checkout local, leia cada página com `python scripts/wiki.py ler <id> --nivel visao`.
-
-| Página | Status | Uso neste módulo |
+| Tipo | Recurso | Uso neste módulo |
 |---|---|---|
-| [`conceito/modelo-de-linguagem-de-grande-escala`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/modelo-de-linguagem-de-grande-escala.md) | revisado | Definição de LLM, fases de treino e limites. Seções 1 e 5. |
-| [`conceito/atencao`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/atencao.md) | revisado | Mecanismo do Transformer que pondera as partes do contexto. Seção 1. |
-| [`conceito/constituicao-do-claude`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/constituicao-do-claude.md) | rascunho | Documento de princípios que a Anthropic usa no treino do Claude. Seção 1, pós-treinamento. |
-| [`conceito/token`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/token.md) | revisado | Unidade de custo e de limite da API. Seção 2. |
-| [`conceito/tokenizacao`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/tokenizacao.md) | revisado | Como o texto vira tokens. Seção 2. |
-| [`conceito/janela-de-contexto`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/janela-de-contexto.md) | revisado | Limite de tokens por chamada e janela como recurso escasso. Seção 3. |
-| [`documento/anthropic-academy-intro-to-ai-capabilities-and-limitations`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/anthropic-academy-intro-to-ai-capabilities-and-limitations.md) | revisado | Anotações do curso AI Capabilities and Limitations. Seção 5. |
-| [`conceito/sicofancia-de-llm`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/sicofancia-de-llm.md) | rascunho | Limitação: o modelo concorda com quem pergunta. Complementa a seção 5. |
-| [`conceito/aprendizado-por-atalho`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/aprendizado-por-atalho.md) | rascunho | Limitação: regra de decisão apoiada numa pista superficial. Complementa a seção 5. |
-| [`conceito/4d-framework`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/4d-framework.md) | revisado | As quatro competências do AI Fluency. Seção 6. |
-| [`documento/anthropic-academy-ai-fluency-framework-and-foundations`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/anthropic-academy-ai-fluency-framework-and-foundations.md) | revisado | Anotações do curso AI Fluency. Seção 6. |
+| Artigo científico | [Attention Is All You Need](https://arxiv.org/abs/1706.03762), Vaswani et al., 2017 | Origem do Transformer e do mecanismo de atenção. Seção 1. |
+| Curso gratuito | [Tokenizers](https://huggingface.co/learn/llm-course/chapter2/4), Hugging Face LLM Course | Como o texto vira tokens. Seção 2. |
 
 ## Autoavaliação
 

@@ -48,7 +48,6 @@ Material de apoio:
 
 - [Recursos oficiais e complementares](recursos/README.md)
 - [Glossário](glossario/README.md)
-- [VFX LLM Wiki](https://github.com/vbfelix/vfx-llm-wiki) (repositório privado): cada módulo tem uma seção **Na Wiki** com as páginas relacionadas
 
 ### Por que esta ordem
 
@@ -79,7 +78,7 @@ Estrutura de cada módulo:
 - **Decisões de arquitetura**: escolhas que o exame avalia.
 - **Laboratório**: exercício prático.
 - **Recursos**: cursos, documentação, artigos e materiais gratuitos. Todos os links foram verificados em 04/12/2026.
-- **Na Wiki**: páginas do segundo cérebro do autor ([VFX LLM Wiki](https://github.com/vbfelix/vfx-llm-wiki), repositório privado) ligadas a cada seção do módulo.
+- **Leituras complementares**: artigos e pesquisas ligados a cada seção do módulo.
 - **Autoavaliação**: perguntas para revisão.
 
 ---

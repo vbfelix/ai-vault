@@ -130,26 +130,14 @@ Um bom escalonamento inclui um resumo do caso, o que já foi feito e o motivo do
 | Relatório | [Context Rot: How Increasing Input Tokens Impacts LLM Performance](https://www.trychroma.com/research/context-rot), Chroma ([código](https://github.com/chroma-core/context-rot)) |
 | Artigo científico | [Lost in the Middle: How Language Models Use Long Contexts](https://aclanthology.org/2024.tacl-1.9/), Liu et al., TACL 2024 |
 
-## Na Wiki
+## Leituras complementares
 
-O [VFX LLM Wiki](https://github.com/vbfelix/vfx-llm-wiki) é o segundo cérebro do autor. O repositório é privado: os links abrem somente para quem tem acesso. No checkout local, leia cada página com `python scripts/wiki.py ler <id> --nivel visao`.
-
-| Página | Status | Uso neste módulo |
+| Tipo | Recurso | Uso neste módulo |
 |---|---|---|
-| [`conceito/engenharia-de-contexto`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/engenharia-de-contexto.md) | rascunho | Montagem de tudo o que o modelo recebe. Seção 1. |
-| [`conceito/context-rot`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/context-rot.md) | rascunho | Queda de qualidade com o crescimento da entrada. Seção 1. |
-| [`documento/context-rot-pesquisa`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/context-rot-pesquisa.md) | rascunho | Origem do termo, relatório da Chroma e leitura da Anthropic. Seção 1. |
-| [`documento/claude-dev-new-rules-of-context-engineering`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/claude-dev-new-rules-of-context-engineering.md) | rascunho | Regras de contexto para a geração Claude 5. Seções 1 e 3. |
-| [`conceito/janela-de-contexto`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/janela-de-contexto.md) | revisado | Janela como recurso escasso. Seções 1 e 3. |
-| [`conceito/compactacao-de-contexto`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/compactacao-de-contexto.md) | rascunho | Resumo da conversa perto do limite e a perda de detalhe. Seção 2. |
-| [`conceito/memoria-de-longo-prazo-de-agentes`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/memoria-de-longo-prazo-de-agentes.md) | rascunho | Memória entre sessões. Seção 2. |
-| [`documento/anthropic-research/components-of-agent-memory`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/anthropic-research/components-of-agent-memory.md) | rascunho | Como o Claude grava e organiza memória entre sessões. Seção 2. |
-| [`conceito/agentes-de-longa-duracao`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/agentes-de-longa-duracao.md) | rascunho | Agentes que trabalham por muitas horas ou sessões. Seções 2 e 3. |
-| [`conceito/contexto-de-agente`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/contexto-de-agente.md) | revisado | Camadas de contexto de um agente. Seção 3. |
-| [`conceito/rag`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/conceitos/ia/rag.md) | revisado | Recuperação sob demanda. Seção 3. |
-| [`documento/anthropic-research/trustworthy-agents`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/anthropic-research/trustworthy-agents.md) | rascunho | Princípios da Anthropic para agentes confiáveis, perguntas de esclarecimento e permissões. Seção 5. |
-| [`documento/anthropic-research/agents-judgment-calls`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/anthropic-research/agents-judgment-calls.md) | rascunho | Estudo: especialistas seguem a inclinação do agente sem perceber. Seção 7. |
-| [`documento/anthropic-research/demystifying-evals-for-ai-agents`](https://github.com/vbfelix/vfx-llm-wiki/blob/main/wiki/documentos/anthropic-research/demystifying-evals-for-ai-agents.md) | rascunho | Roteiro da Anthropic para avaliar agentes. Seções 6 e 7. |
+| Artigo | [The new rules of context engineering for Claude 5 generation models](https://claude.dev/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models/), claude.dev | Regras de contexto para a geração Claude 5. Seções 1 e 3. |
+| Pesquisa | [Components of agent memory](https://www.anthropic.com/research/components-of-agent-memory), Anthropic | Como o Claude grava e organiza memória entre sessões. Seção 2. |
+| Pesquisa | [Trustworthy agents](https://www.anthropic.com/research/trustworthy-agents), Anthropic | Permissões e perguntas de esclarecimento. Seção 5. |
+| Pesquisa | [Agents and judgment calls](https://www.anthropic.com/research/agents-judgment-calls), Anthropic | Especialistas seguem a inclinação do agente sem perceber. Seção 7. |
 
 ## Autoavaliação
 
